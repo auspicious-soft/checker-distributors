@@ -1,1 +1,1 @@
-# checkers-distributors
+# checker-distributors
